@@ -64,13 +64,13 @@ Introductions
 Lecture: History of Computation/Binary<br>
 Mini-project: Website 1 (HTML/CSS)<br>
 Examples: [Earlier web art] “Mouchette” by Martine Neddam (1996) (CONTENT WARNING: suicide; please feel free to skip if this is a trigger for you); “My Boyfriend Came Back from the War” by Olia Lialina (1996); “Shop Mandiberg” by Micheal Mandiberg (2001); "Domestic Tension" by Wafaa Bilal (2007); and "GeoGoo" by JODI (2008)<br>
-Suggested Reading: pp 3-11 and 32 - 38 from Sadie Plant’s Zeros and Ones 
+> Suggested Reading: pp 3-11 and 32 - 38 from Sadie Plant’s Zeros and Ones 
 
 FEB 17<br>
 Lecture: Growing up Online, Web Art Growing Up<br>
 Mini-project: Website 2 (HTML/CSS)<br>
 Examples: [Later web art] “Words of Guerrero” by Pablo Somonte Ruano (2018); "The Poem that Crossed the Atlantic" by María Mencía (2019); “ThingThingThing” by zzyw (2019); “i have too much to hide” by Benjamin Krusling (2021)<br>
-Suggested reading: “Elsewhere, After the Flood: Glitch Feminism and the Genesis of a Glitch Body Politic” by Legacy Russell; “The I in Internet” by Jia Tolentino; “Digital Resistance and Monkey-Wrenching” video and text by Grayson Earle; “Afro Cyber Resistance” video by Tabita Rezaire
+> Suggested reading: “Elsewhere, After the Flood: Glitch Feminism and the Genesis of a Glitch Body Politic” by Legacy Russell; “The I in Internet” by Jia Tolentino; “Digital Resistance and Monkey-Wrenching” video and text by Grayson Earle; “Afro Cyber Resistance” video by Tabita Rezaire
 
 FEB 24 <br>
 Lecture: What Does It Mean When We Interact with Art?<br>
