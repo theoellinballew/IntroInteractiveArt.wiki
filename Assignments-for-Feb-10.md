@@ -1,5 +1,5 @@
 1. Please fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSf6S4OBqhhqmG2zqGZxJiCQs437YKDjrNWpxgGPNIysNlLqFA/viewform?usp=sf_link) for which mini-projects you'd like to critique/discuss and what date you'd like to do your Zoom choreography. Btw, after doing some calculations, I've realized (very happily!) that you will all get to critique/discuss two of your mini-projects. 
-2. Complete [this tutorial] (https://theo.land/tutorial/one.html) to make your first website!!
+2. Complete [this tutorial](https://theo.land/tutorial/one.html) to make your first website!!
 3. Please read/view the following early works of web art: “[Mouchette](http://mouchette.org/)” by Martine Neddam (1996) (CONTENT WARNING: suicide; please feel free to skip if this is a trigger for you); “[My Boyfriend Came Back from the War](http://www.teleportacia.org/war/)” by Olia Lialina (1996); “[Shop Mandiberg](https://www.mandiberg.com/shop-mandiberg/)” by Micheal Mandiberg (2001); "[Domestic Tension](https://wafaabilal.com/domestic-tension/)" by Wafaa Bilal (2007); and "[GeoGoo](https://geogoo.net/)" by JODI (2008).
 
 NOTE: You never need to spend more than a total of four hours per week on homework for this class. 
