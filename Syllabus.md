@@ -68,8 +68,8 @@ Examples: [Earlier web art] “Mouchette” by Martine Neddam (1996) (CONTENT WA
 
 FEB 17<br>
 Lecture: Growing up Online, Web Art Growing Up<br>
-Mini-project: Website 2 (HTML/CSS)<br>
-Examples: [Later web art] “Words of Guerrero” by Pablo Somonte Ruano (2018); "The Poem that Crossed the Atlantic" by María Mencía (2019); “ThingThingThing” by zzyw (2019); “i have too much to hide” by Benjamin Krusling (2021)<br>
+Mini-project: Website 2 (HTML/CSS) (using [this tutorial](https://theo.land/tutorial/two.html) )<br>
+Examples: [Later web art] “[Words of Guerrero](https://oral.pub/WordsofGuerrero/)” by Pablo Somonte Ruano (2018); "[The Poem that Crossed the Atlantic](http://winnipeg.mariamencia.com/poem/)" by María Mencía (2019); “[ThingThingThing](https://www.zzyw.org/thingthingthing/)” by zzyw (2019); “[i have too much to hide](https://www.canopycanopycanopy.com/contents/i-have-too-much-to-hide)” by Benjamin Krusling (2021)<br>
 > Suggested reading: “Elsewhere, After the Flood: Glitch Feminism and the Genesis of a Glitch Body Politic” by Legacy Russell; “The I in Internet” by Jia Tolentino; “Digital Resistance and Monkey-Wrenching” video and text by Grayson Earle; “Afro Cyber Resistance” video by Tabita Rezaire
 
 FEB 24 <br>
