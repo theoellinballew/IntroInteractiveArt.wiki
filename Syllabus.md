@@ -1,5 +1,5 @@
-* * * * * * * # INTRODUCTION TO INTERACTIVE ART
-* * * * * * * # BROOKLYN COLLEGE (CUNY)
+* * * * * * * # INTRODUCTION TO (DIGITAL) INTERACTIVE ART
+* * * * * * * # CUNY BROOKLYN COLLEGE
 * * * * * * * # ARTD.2561
 * * * * * * * # SPRING 2022
 * * * * * * * # THURS 9:30AM - 1:10PM
