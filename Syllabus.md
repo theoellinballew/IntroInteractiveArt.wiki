@@ -73,21 +73,21 @@ Examples: [Later web art] “[Words of Guerrero](https://oral.pub/WordsofGuerrer
 > Suggested reading: “Elsewhere, After the Flood: Glitch Feminism and the Genesis of a Glitch Body Politic” by Legacy Russell; “The I in Internet” by Jia Tolentino; “Digital Resistance and Monkey-Wrenching” video and text by Grayson Earle; “Afro Cyber Resistance” video by Tabita Rezaire
 
 FEB 24 <br>
-Lecture: What Does It Mean When We Interact with Art?<br>
-Mini-project: 3 apps (Processing)<br>
-Examples: [Installations made with Processing] **
+Lecture: Cohabitating with AI 1: Algorithm Bias<br>
+Mini-project: [AI Collaboration 1](https://github.com/theoellinballew/IntroInteractiveArt/wiki/AI-Collaboration-1) (ArtBreeder)<br>
+Examples: [AI Collaboration 1] Our Arrival by Allison Parrish (preface and any two pages), talks by Stephanie Dinkins<br>
+> Suggested readings: “Poor Meme, Rich Meme” by Aria Dean and Chapter 4 (pp. 59-80) of A People’s Guide to Artificial Intelligence by Mimi Onuoha and Mother Cyborg. Additional/optional: pp. 79 - 99 "Orienting Orientalism, or How to Map Cyberspace" by Wendy Hui Kyong Chun. 
 
 MAR 3<br>
 Lecture: Who Runs the Internet?<br>
+Mini-project: 3 apps (Processing)<br>
+Examples: [Installations made with Processing] **
+
+MAR 10<br>
+Lecture: What Does It Mean When We Interact with Art?<br>
 Mini-project: Remix code (Processing OR HTML/CSS) <br>
 Examples: [Interactive Art-Activism] **<br>
 Suggested readings: “The Authoritarian Trade-Off” by Jathan Sadowski and Tung Hui-Hu
-
-MAR 10<br>
-Lecture: Cohabitating with AI 1: Algorithm Bias<br>
-Mini-project: AI Collaboration 1 (ArtBreeder)<br>
-Examples: [AI Collaboration 1] Our Arrival by Allison Parrish (preface and any two pages), talks by Stephanie Dinkins<br>
-Suggested readings: “Poor Meme, Rich Meme” by Aria Dean and Chapter 4 (pp. 59-80) of A People’s Guide to Artificial Intelligence by Mimi Onuoha and Mother Cyborg. Additional/optional: pp. 79 - 99 "Orienting Orientalism, or How to Map Cyberspace" by Wendy Hui Kyong Chun. 
 
 MAR 17 <br>
 Lecture: Cohabitating with AI 2: Robots’ Rights<br>
