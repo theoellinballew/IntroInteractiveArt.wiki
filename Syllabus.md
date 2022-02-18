@@ -72,9 +72,9 @@ Mini-project: Website 2 (HTML/CSS) (using [this tutorial](https://theo.land/tuto
 Examples: [Later web art] “[Words of Guerrero](https://oral.pub/WordsofGuerrero/)” by Pablo Somonte Ruano (2018); "[The Poem that Crossed the Atlantic](http://winnipeg.mariamencia.com/poem/)" by María Mencía (2019); “[ThingThingThing](https://www.zzyw.org/thingthingthing/)” by zzyw (2019); “[i have too much to hide](https://www.canopycanopycanopy.com/contents/i-have-too-much-to-hide)” by Benjamin Krusling (2021)<br>
 > Suggested reading: “Elsewhere, After the Flood: Glitch Feminism and the Genesis of a Glitch Body Politic” by Legacy Russell; “The I in Internet” by Jia Tolentino; “Digital Resistance and Monkey-Wrenching” video and text by Grayson Earle; “Afro Cyber Resistance” video by Tabita Rezaire
 
-[FEB 24](https://github.com/theoellinballew/IntroInteractiveArt/wiki/AI-Collaboration-1) <br>
+[FEB 24](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Feb-24) <br>
 Lecture: Cohabitating with AI 1: Algorithm Bias<br>
-Mini-project: AI Collaboration 1(https://github.com/theoellinballew/IntroInteractiveArt/wiki/AI-Collaboration-1) (ArtBreeder)<br>
+Mini-project: AI Collaboration 1 (ArtBreeder)<br>
 Examples: [AI Collaboration 1] Our Arrival by Allison Parrish (preface and any two pages), talks by Stephanie Dinkins<br>
 > Suggested readings: “Poor Meme, Rich Meme” by Aria Dean and Chapter 4 (pp. 59-80) of A People’s Guide to Artificial Intelligence by Mimi Onuoha and Mother Cyborg. Additional/optional: pp. 79 - 99 "Orienting Orientalism, or How to Map Cyberspace" by Wendy Hui Kyong Chun. 
 
