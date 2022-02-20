@@ -1,6 +1,6 @@
 Zoom Choreographies
-<br>Feb 17 Ying AND Priscilla
-<br>Feb 24 Adam 
+<br>Feb 17 Priscilla
+<br>Feb 24 Ying 
 <br>Mar 3 Lorraine AND Gabriela
 <br>Mar 10 Ruby
 <br>Mar 17 Thalia
