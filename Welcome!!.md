@@ -1,0 +1,1 @@
+Please click on "Syllabus" to get the full syllabus -- from there, you'll find links to the various assignments. 
