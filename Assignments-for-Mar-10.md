@@ -1,0 +1,4 @@
+1. Remix code! Remember, try to bring a feeling of play to this; I'm only grading for effort. Following our exercise in class, make at least one new Processing sketch that incorporates code from one or two peers' sketches. You may only take a few specific lines, or you may dive in, copy-and-pasting a ton of code and then cutting stuff out till you have something that works. Experiment with everything! Error messages are okay! 
+2. Review the preface and at least two other pages (any two other pages) of [Our Arrival](https://q-safe-q.tumblr.com/tagged/allisonparrish/) by Allison Parrish, and read about [LAUREN](https://immerse.news/feeling-at-home-between-human-and-ai-6047561e7f04) by Lauren McCarthy (be sure to watch the 4-min video too). We will be discussing in class!
+3. Next time (Mar 17), we will be discussing some interactive digital installation works. I'll post those here shortly, in case you want to look at them ahead of time!
+
