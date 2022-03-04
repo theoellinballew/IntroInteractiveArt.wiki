@@ -81,18 +81,17 @@ Examples: [AI Collaboration 1] Our Arrival by Allison Parrish (preface and any t
 [MAR 3](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-March-3)<br>
 Lecture: Who Runs the Internet?<br>
 Mini-project: 3 apps (Processing)<br>
-Examples: [Installations made with Processing] **
 
-MAR 10<br>
+[MAR 10](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-10)<br>
 Lecture: What Does It Mean When We Interact with Art?<br>
-Mini-project: Remix code (Processing OR HTML/CSS) <br>
+Mini-project: Remix code (Processing) <br>
 Examples: [Interactive Art-Activism] **<br>
 Suggested readings: “The Authoritarian Trade-Off” by Jathan Sadowski and Tung Hui-Hu
 
 MAR 17 <br>
 Lecture: Cohabitating with AI 2: Robots’ Rights<br>
 Mini-project: AI Collaboration 2 (Conversation with a bot)<br>
-Examples: [AI Collaboration 2] Rerites by Jhave and LAUREN by Lauren McCarthy 
+Examples: [Interactive Installations] Rerites by Jhave and LAUREN by Lauren McCarthy 
 
 MAR 24 <br>
 Lecture: Is a Game a Work of Art?<br>
