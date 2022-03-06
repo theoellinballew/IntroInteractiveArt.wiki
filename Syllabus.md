@@ -75,7 +75,7 @@ Examples: [Later web art] “[Words of Guerrero](https://oral.pub/WordsofGuerrer
 [FEB 24](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Feb-24) <br>
 Lecture: Cohabitating with AI 1: Algorithm Bias<br>
 Mini-project: AI Collaboration 1 (ArtBreeder)<br>
-Examples: [AI Collaboration 1] Our Arrival by Allison Parrish (preface and any two pages), talks by Stephanie Dinkin, LAUREN by Lauren McCarthy s<br>
+Examples: [AI Collaboration 1] "Our Arrival" by Allison Parrish (preface and any two pages), "Conversations with Bina48" by Stephanie Dinkins, "LAUREN" by Lauren McCarthy, Lilian-Yvonne Bertram<br>
 > Suggested readings: “Poor Meme, Rich Meme” by Aria Dean and Chapter 4 (pp. 59-80) of A People’s Guide to Artificial Intelligence by Mimi Onuoha and Mother Cyborg. Additional/optional: pp. 79 - 99 "Orienting Orientalism, or How to Map Cyberspace" by Wendy Hui Kyong Chun. 
 
 [MAR 3](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-March-3)<br>
@@ -91,7 +91,7 @@ Suggested readings: “The Authoritarian Trade-Off” by Jathan Sadowski and Tun
 MAR 17 <br>
 Lecture: Cohabitating with AI 2: Robots’ Rights<br>
 Mini-project: AI Collaboration 2 (Conversation with a bot)<br>
-Examples: [Interactive Installations] Jacolby Satterwhite, Moreshin Allayari, Lynne Hershman Leeson
+Examples: [Interactive Installations] Jacolby Satterwhite, Moreshin Allayari, Lynne Hershman Leeson, Secret Garden by Stephanie Dinkins
 
 MAR 24 <br>
 Lecture: Is a Game a Work of Art?<br>
