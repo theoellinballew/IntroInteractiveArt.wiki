@@ -91,7 +91,7 @@ Suggested readings: “The Authoritarian Trade-Off” by Jathan Sadowski and Tun
 MAR 17 <br>
 Lecture: Cohabitating with AI 2: Robots’ Rights<br>
 Mini-project: AI Collaboration 2 (Conversation with a bot)<br>
-Examples: [Interactive Installations] Jacolby Satterwhite, Moreshin Allayari, Lynne Hershman Leeson, Secret Garden by Stephanie Dinkins
+Examples: [Interactive Installations] Moreshin Allayari, Lynne Hershman Leeson, Secret Garden by Stephanie Dinkins
 
 MAR 24 <br>
 Lecture: Is a Game a Work of Art?<br>
@@ -108,7 +108,7 @@ Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rache
 APR 7 <br>
 Lecture: <br>
 Mini-project: DIY electronics <br>
-Reading:  
+Reading:  [Examples of art made with DIY electronics] 
 
 APR 14 <br>
 Lecture: <br>
