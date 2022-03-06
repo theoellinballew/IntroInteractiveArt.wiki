@@ -75,7 +75,7 @@ Examples: [Later web art] “[Words of Guerrero](https://oral.pub/WordsofGuerrer
 [FEB 24](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Feb-24) <br>
 Lecture: Cohabitating with AI 1: Algorithm Bias<br>
 Mini-project: AI Collaboration 1 (ArtBreeder)<br>
-Examples: [AI Collaboration 1] Our Arrival by Allison Parrish (preface and any two pages), talks by Stephanie Dinkins<br>
+Examples: [AI Collaboration 1] Our Arrival by Allison Parrish (preface and any two pages), talks by Stephanie Dinkin, LAUREN by Lauren McCarthy s<br>
 > Suggested readings: “Poor Meme, Rich Meme” by Aria Dean and Chapter 4 (pp. 59-80) of A People’s Guide to Artificial Intelligence by Mimi Onuoha and Mother Cyborg. Additional/optional: pp. 79 - 99 "Orienting Orientalism, or How to Map Cyberspace" by Wendy Hui Kyong Chun. 
 
 [MAR 3](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-March-3)<br>
@@ -85,13 +85,13 @@ Mini-project: 3 apps (Processing)<br>
 [MAR 10](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-10)<br>
 Lecture: What Does It Mean When We Interact with Art?<br>
 Mini-project: Remix code (Processing) <br>
-Examples: [Interactive Art-Activism] **<br>
+Examples: [Interactive Art-Activism] “[Digital Resistance and Monkey-Wrenching](https://pioneerworks.org/broadcast/grayson-earle-digital-disruption/)” video and text by Grayson Earle + “[Afro Cyber Resistance](https://vimeo.com/114353901)” video by Tabita Rezaire<br>
 Suggested readings: “The Authoritarian Trade-Off” by Jathan Sadowski and Tung Hui-Hu
 
 MAR 17 <br>
 Lecture: Cohabitating with AI 2: Robots’ Rights<br>
 Mini-project: AI Collaboration 2 (Conversation with a bot)<br>
-Examples: [Interactive Installations] Rerites by Jhave and LAUREN by Lauren McCarthy 
+Examples: [Interactive Installations] Jacolby Satterwhite, Moreshin Allayari, Lynne Hershman Leeson
 
 MAR 24 <br>
 Lecture: Is a Game a Work of Art?<br>
