@@ -89,7 +89,7 @@ Mini-project: Remix code (Processing) <br>
 Examples: [Interactive Art-Activism] “[Digital Resistance and Monkey-Wrenching](https://pioneerworks.org/broadcast/grayson-earle-digital-disruption/)” video and text by Grayson Earle + “[Afro Cyber Resistance](https://vimeo.com/114353901)” video by Tabita Rezaire<br>
 Suggested readings: “The Authoritarian Trade-Off” by Jathan Sadowski and Tung Hui-Hu
 
-MAR 17 <br>
+[MAR 17](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-17) <br>
 Lecture: Cohabitating with AI 2: Robots’ Rights<br>
 Mini-project: AI Collaboration 2 (Conversation with a bot)<br>
 Examples: [Interactive Installations] Moreshin Allayari, Lynne Hershman Leeson, Secret Garden by Stephanie Dinkins
