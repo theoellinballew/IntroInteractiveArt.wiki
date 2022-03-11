@@ -10,7 +10,7 @@ Theo Ellin Ballew (they/she)<br>
 Email: theo@oral.pub<br>
 Website: https://theo.land/<br>
 Office hours: by appointment<br>
-Zoom: ****
+Zoom: https://us02web.zoom.us/j/85101634832?pwd=dXZBR3MvUldGZjNwczd3aGo0TXZUdz09
 
 ### COURSE DESCRIPTION
 Introduction to Interactive Art asks how computation can be used to produce interactive art. Students are introduced to a wide range of tools, all of which they use to create “mini-projects”: binary poems, web art made with HTML/CSS, collaborations with artificial intelligence, Processing-based web apps, video games developed in Unity, and physical computing with Arduino. We also look at examples of how these tools have been used by contemporary artists. At the conclusion of the course, students develop their skills in one of the tools we’ve covered, in service of a final project. Optional theoretical readings give more information/perspectives on the topics covered in lectures. No experience in computation is necessary. Students only need access to a standard laptop or desktop computer. Cost of materials: $0 - $50 (depending on whether or not you want to experiment with physical computing). Syllabus is subject to change.
