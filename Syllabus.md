@@ -94,10 +94,10 @@ Lecture: Cohabitating with AI 2: Robots’ Rights<br>
 Mini-project: AI Collaboration 2 (Conversation with a bot)<br>
 Examples: [Interactive Installations] Moreshin Allayari, Lynne Hershman Leeson, Secret Garden by Stephanie Dinkins
 
-MAR 24 <br>
+[MAR 24](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-24) <br>
 Lecture: Is a Game a Work of Art?<br>
 Mini-project: Microgame 1 (Unity)<br>
-Examples: [Online video games] **<br>
+Examples: [Online video games]<br>
 	Suggested readings: “On navigating the tension between physical and digital realms”
 interview with Rindon Johnson ** 
 
