@@ -97,11 +97,11 @@ Examples: [Interactive Installations] Moreshin Allayari, Lynne Hershman Leeson, 
 [MAR 24](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-24) <br>
 Lecture: Is a Game a Work of Art?<br>
 Mini-project: Microgame 1 (Unity)<br>
-Examples: [Online video games]<br>
+Examples: [Online video games - everyone on their own]<br>
 	Suggested readings: “On navigating the tension between physical and digital realms”
 interview with Rindon Johnson ** 
 
-MAR 31 <br>
+[MAR 31](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-31) <br>
 Lecture: What is VR and What Will It Be?<br>
 Mini-project: Microgame 2 (Unity) <br>
 Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
