@@ -108,19 +108,19 @@ Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rache
 
 APR 7 <br>
 Lecture: <br>
-Mini-project: DIY electronics <br>
-Reading:  [Examples of art made with DIY electronics] 
+Mini-project: Three questions <br>
+Reading:  
 
 APR 14 <br>
 Lecture: <br>
 Mini-project: Final Prep<br>
-Reading:  
+Reading: Each student brings in an article about the internet and/or being creative online that’s important to them.
 
 [Spring Break - no class Apr 21] 
 
 APR 28 <br>
-Mini-project: Autodidact<br>
-Reading: Each student brings in an article about the internet and/or being creative online that’s important to them.
+Mini-project: Museum field trip<br>
+
 
 MAY 5 [FINAL CRITIQUES]
 
