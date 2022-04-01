@@ -106,15 +106,13 @@ Lecture: What is VR and What Will It Be?<br>
 Mini-project: Microgame 2 (Unity) <br>
 Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
 
-APR 7 <br>
-Lecture: <br>
-Mini-project: Three questions <br>
-Reading:  
+[APR 7](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-7) <br>
+Mini-project: Three ideas for your final <br>
+Reading: 
 
 APR 14 <br>
-Lecture: <br>
-Mini-project: Final Prep<br>
-Reading: Each student brings in an article about the internet and/or being creative online that’s important to them.
+Mini-project: Progress on your final <br>
+Reading: 
 
 [Spring Break - no class Apr 21] 
 
