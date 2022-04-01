@@ -1,0 +1,2 @@
+1. Bring in (and upload to Zoho) 3 ideas for your final. Each idea must be described in 200-400 words -- please check your word count! As I said in class, don't worry about the quality of the writing or the formatting. DO worry about explaining specifics about what you will do, how you will do it, etc. -- get as specific as you can within the word count. 
+2. Bring in 3 works of interactive art OR computational art that you find online and find interesting. 
