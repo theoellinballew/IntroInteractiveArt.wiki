@@ -115,9 +115,8 @@ Mini-project: Progress on your final <br>
 
 [Spring Break - no class Apr 21] 
 
-APR 28 <br>
+[APR 28](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-28-(museum)) <br>
 Mini-project: Museum field trip<br>
-
 
 MAY 5 [FINAL CRITIQUES]
 
