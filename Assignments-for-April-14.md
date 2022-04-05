@@ -1,0 +1,1 @@
+Do some work on your final project! Be ready to present your progress; we will discuss in class. No reading for this week! 
