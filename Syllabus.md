@@ -108,11 +108,10 @@ Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rache
 
 [APR 7](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-7) <br>
 Mini-project: Three ideas for your final <br>
-Reading: 
+Reading: Three works of interactive/computational art that are inspiring to you
 
-APR 14 <br>
+[APR 14](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-14) <br>
 Mini-project: Progress on your final <br>
-Reading: 
 
 [Spring Break - no class Apr 21] 
 
