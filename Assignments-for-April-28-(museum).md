@@ -1,4 +1,6 @@
-I encourage everyone to make a museum plan -- it's a huge space ! Anything that involves interaction OR computation is up for discussion. I'm especially excited about: <Br>
+We'll meet at MOMA at 10:15 (it opens at 10:30). We'll split up to walk around as we please, and then meet in Central Park at 12 for picnic lunch (byo) and discussion. 
+
+I encourage everyone to [take a look at the exhibitions](https://www.moma.org/calendar/exhibitions/) ahead of time, and make a plan for what you'd like to see. Focus on anything that involves interaction OR computation! Make sure to see the following: <Br>
 Abbas and Abou-Rahme:https://www.moma.org/calendar/exhibitions/5272<Br>
 Nam June Paik: https://www.moma.org/calendar/galleries/5259<Br>
 Guadalupe Maravilla: https://www.moma.org/calendar/galleries/5373
