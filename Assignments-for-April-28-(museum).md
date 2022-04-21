@@ -1,3 +1,5 @@
+Before class, please be sure to fill out [this form](https://docs.google.com/forms/d/16iGQCxEiILpjUaMxLoAqkOjl5GG5MqZ0RMeDSCz4iHo/edit), telling me when you would like to go up for critique. 
+
 We'll meet at MOMA at 10:15 (it opens at 10:30). We'll split up to walk around as we please, and then meet in Central Park at 12 for picnic lunch (byo) and discussion. 
 
 I encourage everyone to [take a look at the exhibitions](https://www.moma.org/calendar/exhibitions/) ahead of time, and make a plan for what you'd like to see. Focus on anything that involves interaction OR computation! Make sure to see the following: <Br>
