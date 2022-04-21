@@ -1,0 +1,1 @@
+All finals should take 5-10 minutes to view in full. We are splitting final critiques across two days! 
