@@ -118,11 +118,9 @@ Mini-project: Progress on your final <br>
 [APR 28](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-28-(museum)) <br>
 Mini-project: Museum field trip<br>
 
-MAY 5 [FINAL CRITIQUES]
+[MAY 5/12 FINAL CRITIQUES](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Final-Critiques)
 
-MAY 12  [FINAL CRITIQUES]
-
-MAY 19 [FINAL EXAM - FINAL PORTFOLIOS/CELEBRATION] 
+MAY 19 [CELEBRATION] 
 
 ### LAND ACKNOWLEDGEMENT 
 We acknowledge that the land on which we gather (or on which our institution is built and has amassed power) is the rightful territory of the Lenape people. If we are not indigenous, we are accountable to the Lenape people as beneficiaries of the violence that makes it possible for us to be here. 
