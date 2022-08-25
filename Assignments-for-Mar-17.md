@@ -2,7 +2,7 @@
 2. We will also start to think about interactive art-activism with the following short videos: “[Digital Resistance and Monkey-Wrenching](https://pioneerworks.org/broadcast/grayson-earle-digital-disruption/)” by Grayson Earle + “[Afro Cyber Resistance](https://vimeo.com/114353901)” by Tabita Rezaire.
 3. You'll make some AI collaboration texts! See below for instructions.
 
-
+http://www.crystalcodepalace.com/traceryTut.html
 
 
 Make texts to GO WITH/compliment/explain/expand any 3 of your ArtBreeder images. You may want to imagine that you are making an inspirational poster -- maybe the kind some alien would make (or some computer!). To generate the text, use Tracery. Here, the computer will plug in random items from lists you make into structures you make -- like a MadLib. How Tracey works:
